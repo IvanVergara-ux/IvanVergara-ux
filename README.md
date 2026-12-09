@@ -24,6 +24,14 @@
 <h4>Herramientas & Cloud</h4>
 <img src="https://skillicons.dev/icons?i=git,github,docker,cloudflare,vscode,androidstudio,figma,postman,linux&perline=10" />
 
+<h3>🛠️ Tech Skills</h3>
+
+- 💻 JavaScript | TypeScript | Java | Kotlin | Python | HTML | CSS | React | Vite
+- 🖥️ Node.js | Express.js | NestJS | Prisma | REST | MySQL | PostgreSQL | MongoDB | Supabase | Firebase
+- ☁️ Cloudflare | GitHub Pages | Render | Docker | Linux
+- ⚙️ Visual Studio Code | Android Studio | Git | GitHub | GitLab | Postman
+- 🎨 Figma | Canva | Diseño responsive | UI/UX
+
 <hr>
 
 <h3>🧐 Sobre mí</h3>
