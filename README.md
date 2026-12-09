@@ -54,9 +54,5 @@
 
 <h3>📊 Estadísticas</h3>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=IvanVergara-ux&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&icon_color=ffffff&title_color=ffffff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IvanVergara-ux&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=IvanVergara-ux&theme=dark&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" />
 </p>
