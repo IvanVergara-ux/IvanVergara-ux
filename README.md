@@ -45,10 +45,10 @@
 
 <h3>🚀 Proyectos HERXE</h3>
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| **Vivap** | Sistema web privado para una tienda: inventario, ventas y tarjetas de fidelidad, sincronizado al instante entre los dueños | React · Vite · Supabase · Cloudflare |
-| [**HERXE Web**](https://herxe-co.github.io) | Sitio oficial de la empresa, bilingüe (ES/EN) | HTML · CSS · JS · GitHub Pages |
+| Proyecto | Descripción | Estado | Stack |
+|---|---|---|---|
+| **Vivap** | Sistema web privado para una tienda: inventario, ventas, reportes y tarjetas de fidelidad, sincronizado al instante entre todo el equipo. Publicado en su propio dominio, con manual de uso y acompañamiento | ✅ Entregado · en uso diario desde dic. 2026 | React · Vite · Supabase · Cloudflare |
+| [**HERXE Web**](https://herxe-co.github.io) | Sitio oficial de la empresa, bilingüe (ES/EN), con modo claro y oscuro | 🌐 En línea | HTML · CSS · JS · GitHub Pages |
 
 <hr>
 
