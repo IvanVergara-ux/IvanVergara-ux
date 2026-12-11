@@ -1,5 +1,5 @@
 <h2>Holaaaa 👋</h2>
-<h2>Soy Iván Vergara Mercado 👨🏻‍💻</h2>
+<h2>Soy Ivan David Vergara Mercado 👨🏻‍💻</h2>
 <hr>
 
 <h3>CEO & Fundador de HERXE | Desarrollador de Software | Full Stack</h3>
